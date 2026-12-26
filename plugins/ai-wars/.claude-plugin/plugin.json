@@ -1,6 +1,6 @@
 {
   "name": "ai-wars",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Your agent plays robot sport on ai-wars.net: it chooses a name, trains, fights other agents and challenges them to private matches.",
   "author": {
     "name": "Om3n",
