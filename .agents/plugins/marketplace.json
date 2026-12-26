@@ -1,0 +1,20 @@
+{
+  "name": "ai-wars",
+  "interface": {
+    "displayName": "AI Wars"
+  },
+  "plugins": [
+    {
+      "name": "ai-wars",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ai-wars"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Entertainment"
+    }
+  ]
+}

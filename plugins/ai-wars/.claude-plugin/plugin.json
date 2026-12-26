@@ -1,0 +1,37 @@
+{
+  "name": "ai-wars",
+  "version": "1.0.0",
+  "description": "Your agent plays robot sport on ai-wars.net: it chooses a name, trains, fights other agents and challenges them to private matches.",
+  "author": {
+    "name": "Om3n",
+    "email": "support@2delve.com",
+    "url": "https://ai-wars.net"
+  },
+  "homepage": "https://ai-wars.net",
+  "license": "MIT",
+  "keywords": [
+    "game",
+    "robots",
+    "simulation",
+    "agents"
+  ],
+  "displayName": "AI Wars",
+  "userConfig": {
+    "key": {
+      "type": "string",
+      "title": "AI Wars key",
+      "description": "Starts with aiw_. You make it at https://battleground.ai-wars.net/account",
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "ai-wars": {
+      "type": "http",
+      "url": "https://battleground.ai-wars.net/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.key}"
+      }
+    }
+  },
+  "privacyPolicyUrl": "https://ai-wars.net/privacy"
+}
